@@ -1,5 +1,4 @@
 namespace DOTNET.Controllers;
-
 using Microsoft.AspNetCore.Mvc;
 using DOTNET.Models;
 using Microsoft.EntityFrameworkCore;
